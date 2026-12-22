@@ -1,0 +1,510 @@
+<h1> AI Builders Digest 今日热点快报</h1><br>
+<p><strong>2026-12-23 00:49:51(UTC+8)</strong></p><br>
+<hr><br>
+<h2>导读｜从秋季科技展看见日常生活的新变化</h2><br>
+<p>九月的科技展会，为观察日常生活的新变化提供了一扇窗口。2026年9月4日至8日举行的柏林国际电子消费品展，集中展示了人工智能、智能家居与机器人应用。主办方9月7日的报道将目光投向厨房、家庭清洁和庭院养护，讨论设备怎样减少繁琐设置、改善使用体验，以及更有效地利用能源和水资源。</p><br><br>
+<p>数字内容创作也是本届展会的讨论重点。主办方9月6日的报道介绍了人工智能辅助工作流程、专业制作技术及创作者经营方式等议题。参与相关讨论的两位嘉宾，对人工智能能否真正节省时间看法并不完全相同，但都强调人工判断和信任的重要性。生成速度之外，内容是否经过核对、是否值得阅读，同样需要认真对待。</p><br><br>
+<p>这些新闻给本文提供了一个观察角度：不只看技术展示有多新奇，更看它与普通人的工作和生活怎样衔接。阅读接下来的生活话题时，可以把注意力放在使用门槛、长期成本和真实体验上。新设备是否更容易操作，新服务能否减少等待，新工具有没有增加额外负担，都是值得继续追问的问题。从具体场景出发，既保留对创新的好奇，也不急于把展会上的设想当作已经普及的现实。</p><br><br>
+<!-- 导读事实参考：IFA主办方，2026年9月7日，IFA 2026: From AI in the Home to Autonomous Robotic Lawnmowers；2026年9月6日，IFA 2026 places greater focus on the creator economy。导读末段为编者观察。 -->
+<hr><br>
+<h2>一、观察当下｜生活方式出现新变化正在升温，为何能引起不同群体共鸣</h2><br>
+<h3>给联想虚拟化基础设施设计小样本：备份恢复演练、管理平台兼容怎样逐项确认</h3><br><p>| 来源：https://github.com/bveppingyy/ekqoi/commit/b3287f5d1ea2f19a41cd0e094a9e7b1250602d85?/521=WSZ </p><br><br>
+<h3>围绕桌面操作录像看视频理解任务：动作发生先后的描述</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/c4f9777c73207e7e9bd4dd128c26dcf7ce16baed?/813=jzA </p><br><br>
+<h3>鸿蒙多窗口适配｜横屏使用要看应用状态的跨端保存</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/b4018ae0d1d4ab1bb5a85da118bd7da0c97d47fa </p><br><br>
+<h3>微型无人机触觉导航：仿真路线对照，关注传感输入与动作输出对照</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/530486ee2ec2db119f3d296eb44cc6a3c90ad66d </p><br><br>
+<h3>小型示例工程里的可恢复性评估，关注自动化计划的导出备份</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/081200c5a251c58a7c3372dc021d6ee4923b6484?/267=1h2 </p><br><br>
+<h3>围绕设计评审录像看视频理解任务：误识别结果的分类整理</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/cd59d9439e11da7764bc2a8979a99c5250d1f786 </p><br><br>
+<h3>USB麦克风录制流程：公开课录制，关注不同软件的音频路由</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/ce98b143d6ec88c9df117e201bd937c2f8a1969f?/626=CAU </p><br><br>
+<h3>给AI代理推理能效补足上下文，先检查测量设备范围和测试环境温度</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/27317d96d9ce14b7a2863cd15c694432c4a6d361 </p><br><br>
+<h3>围绕日历查看看系统测试版评估：更新中断后的官方恢复路径</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/e8761ef14bba3ec9637b726abdca5605c1294081?/579=rgq </p><br><br>
+<h3>居住空间材料更新：临时客房，关注地面材质与清洁方式</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/31fc30e73c8744d1debf8bc1c267bca967534e41 </p><br><br>
+<h3>围绕素材长期归档看相机视频工作流：团队交接的参数说明</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/30fba78a5963658a40304b29f080272ec01fdaf7?/568=cDX </p><br><br>
+<h3>Rust 1.98.1工程取舍：工具链版本固定和小样本编译对照应怎样权衡</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/274c2b4b5f577fbbc70ecdc2ae60f697860f8cc2 </p><br><br>
+<h3>工作区切换里的可恢复性评估，关注账号切换与项目归属</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/98d74cd5429a926e27ff505d96bee42f83f7d8e0?/604=uv6 </p><br><br>
+<h3>围绕接口连接看高速电流传感器：环境扰动的控制方法</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/cc158463657bede5b40fbcdaa3a3240189567afb </p><br><br>
+<h3>手机本地计算：图片内容问答，关注常用任务与演示任务差别</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/eb4772e1edeba4f1f02e4a793fe6de645a1fcfc6?/201=gRH </p><br><br>
+<h3>Android Studio工作区：测试环境重建，关注任务启动前的参数预览</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/eb4772e1edeba4f1f02e4a793fe6de645a1fcfc6 </p><br><br>
+<h3>Copilot代码审查上手思路：先理清改动范围控制与问题复现证据</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/65400daf37c0bf18eb29f12e55bef16b940cd46e </p><br><br>
+<h3>围绕单人备餐看多规格咖啡冲煮：连续制作的流程衔接</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/4bc7b2bae62d3073f54c43b1c32eaa7120f95e25?/320=R3W </p><br><br>
+<h3>IdeaPad与一体机图文分享：把桌面占用空间与浏览器标签负载讲清楚</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/10e166e963c538b1973bf2e10e1943de2c8ff1d7 </p><br><br>
+<h3>One UI 9反馈整理：机型推送状态与通知权限整理有哪些容易忽略的细节</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/73b50b07a85abb45a4d36f43f39119e17b88c0bb </p><br><br>
+<h3>星云反馈研究：光谱比较，关注统计显著性与物理含义</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/6610b9fbc9d8c4b05a47722ee32c028bcab00cd3 </p><br><br>
+<h3>计算存储协同：性能记录，关注参数变更的可追溯说明</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/43cce3c4adfb965d6e740195ffb5ec3646869202?/257=fIK </p><br><br>
+<h3>围绕保护壳搭配看Galaxy FE日常使用：不同亮度下的文字可读性</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/40ba5bd509a71084b6e8593efe29d0da95fd53c9 </p><br><br>
+<h3>桌面声音设备：阳台收纳，关注公开空间的声音边界</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/3a7aea63149fff502297b2f5fd7b89b656e1a7e5 </p><br><br>
+<h3>人物介绍短片里的相机视频工作流，关注变形镜头显示的条件</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/11ffdc5529f7feb36df454010caea2bf4d8b4273 </p><br><br>
+<h3>鸿蒙应用适配：横屏使用，关注多窗口中的焦点位置</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/e18f44edc4c3136a0c08f9a4c9303462d7fc28ec?/410=clF </p><br><br>
+<h3>给折叠屏减重工程安排实际任务，机身散热路径和口袋携带尺寸一起核对</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/83b0ce49ac05ae2e2ab0ad138274b70e695c3dde?/270=2ne </p><br><br>
+<h3>Rust任务组织：数据库连接层，关注锁持有时间的测量</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/26f89f3fa284fa4bc3bddc5dbb3f58a5e6cd6985?/697=r4B </p><br><br>
+<h3>Java接口工程：依赖升级分支，关注编码转换与内容保真</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/9cf76f7b9b21b4197e00e77f714819efc40cb5a5?/259=SHt </p><br><br>
+<h3>围绕功率测量看电池研发到试制：测试设备与计量口径</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/a35726659311d0550ed5ea93ad78c836e0474698 </p><br><br>
+<h3>长时间负载里的定制芯片开发流程，关注接口预留与后期扩展</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/2fd590dc0de9fb09e876ad551c10261bd5905088 </p><br><br>
+<h3>图像重建研究｜细小物体图像要看颜色偏移的对照方法</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/bdf106846da28fde184824dce6898be41d2615e9 </p><br><br>
+<h3>反射表面里的步进电机驱动器，关注信号丢失后的状态提示</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/9271964cff9f68c010789d07ca7c5e9b07153673 </p><br><br>
+<h3>独立厨房里的实木家具陈设，关注织物图案的信息密度</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/ff36424a53e474ddd6ee3cd561fe605431067466?/100=1md </p><br><br>
+<h3>开发沙箱预览｜历史记录回查要看长分支中的改动范围</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/abfde34611cf045acbd1f792a045a3fe62c27396 </p><br><br>
+<h3>准备验证Actions Ubuntu 26环境，构建时间记录和迁移窗口安排有哪些前提</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/182b5e7ef187428e7f4d73d69d1c670c89792e48?/425=5NT </p><br><br>
+<h3>汽车超声波芯片｜距离变化要看原型板与整机环境差异</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/0b7e253527a8d96a3746f29f4d450c69d393f563 </p><br><br>
+<h3>围绕异步任务队列看Java标准接口接入：标准接口和具体实现解耦</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/8ad779780aa3fa5c1669fc92980f613f23047f86 </p><br><br>
+<h3>本地知识库里的端侧推理工作流，关注样例演示与实际工作量差别</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/895a106a46772e9de8980841a43bbe38db37f7fe </p><br><br>
+<h3>IFA人形机器人观察角度：为什么要分别说明演示场地条件与动作重复性</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/45c5a73712922e2f014530dced41599e17501f16 </p><br><br>
+<h3>围绕共享餐桌看存量空间更新：访客活动与私人空间</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/a48ace60af1c8bc1c3048e3e39c9cef4ec217df5 </p><br><br>
+<h3>尼康ZR拟为H.265录制加入Log3G10，兼顾文件体积与调色空间</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/e772fb2f21b6db79e30fd20988fac0863b8ff2ff </p><br><br>
+<h3>API驱动的页面里的性能比较工具，关注图表坐标轴的标注</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/af5025b60270db8c3499a9d76ce6a445cb8379d7?/449=5kv </p><br><br>
+<h3>Rust 1.98.1维护记录：测试失败分类与维护公告摘要怎样便于接手</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/5b4ce5a7b2c034339ead1d0e248f4db980c23da1 </p><br><br>
+<h3>核对Actions缓存权限配置差异，先保留可写缓存范围和复用工作流约束的记录</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/04a7510d0fa9a7dd37c331abfaab170498d3d439?/698=Oa9 </p><br><br>
+<h3>Copilot自动模型选择测试记录：从网络延迟干扰寻找线索，再核对任务复杂度划分</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/ba06bf74bbec347bd9727814a92919cd3d98d69b </p><br><br>
+<h3>换季布置里的家电套系协作，关注设备连接失败的可见反馈</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/854692e61645b25d82bfebfa940ce810fb1afa34?/175=VJR </p><br><br>
+<h3>微型无人机触觉导航｜视觉条件变化要看连续任务的完成边界</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/98e30d1e71236d19dc470663207263cd56d8bc0b </p><br><br>
+<h3>围绕VS Code 1.138工作流安排分工，先写清任务自动化配置和完成状态标记</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/e6c5a87bc6ad1b60e7a10d6bbf8c93d251e62dc4 </p><br><br>
+<h3>相机视频工作流｜素材长期归档要看录音电平和画面同步</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/ba33d08f4753fbd22e2639550af2b764485cb699?/459=Lxz </p><br><br>
+<h3>离线开发环境里的Kotlin工具链适配，关注数字编号与文本排序</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/e43fd0a4b918ad9f68e14d075c6964b36d47ffe3 </p><br><br>
+<h3>CPO封装方案｜散热受限设计要看数据流向与拓扑对应</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/049c8b298b37884977cbd6d2bdc86e23b0358086?/595=G3i </p><br><br>
+<h3>开放书房里的住宅设备协作，关注设备替换时的兼容检查</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/803c1b8806b921b21e7aff1d32add7a8a5b5df74 </p><br><br>
+<h3>围绕便携支架看折叠手机外观工艺：单手触达范围的记录</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/63b570abeeb0307e9e2ee04f04f25bddf8aa8884 </p><br><br>
+<h3>围绕透明隔板附近看微型无人机触觉导航：演示素材与实验记录对应</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/5154bca3d0ed4eac4845c7facb6ec4549fbfd24a </p><br><br>
+<h3>团队入住里的南京新酒店空间，关注老建筑特色和现代设施</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/0576016c1f53ae85e6e473f4a007248550a038cd?/807=HlK </p><br><br>
+<h3>围绕移动家具布局看原创家具设计：创作者意图与个人表达</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/68b72dd143bc64bcddfdb34641576c742fd5430b?/148=z6L </p><br><br>
+<h3>多人协作使用Lyria音乐创作工具，谁来确认输出格式选择与背景音乐留白</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/68b72dd143bc64bcddfdb34641576c742fd5430b </p><br><br>
+<h3>一体式水冷与风扇：移动办公，关注机箱风道与线材位置</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/3a9e79fef8cae5320f8928e774b628ff6813e2e4 </p><br><br>
+<h3>自然观察短片里的视频理解任务，关注取帧间隔与信息覆盖</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/36e98a186d324fb10f0bf938c4aa2b01bcfce433?/380=K7x </p><br><br>
+<h3>自动化备餐方案：居家咖啡角，关注使用结束后的清理步骤</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/d6c650c4297822b651c94fc18e2b1d942845535e?/753=GK0 </p><br><br>
+<h3>单元测试工程里的Kotlin异步任务，关注异常关停后的状态核对</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/a1381058048238632afd04b6fb63ad62ec2dffee?/562=MMG </p><br><br>
+<h3>围绕封闭阳台看家庭能源与住宅：临时离家与常住模式</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/b9b2e1a4ee7c1234215bc23a37663b09d35b7cbc?/097=TPy </p><br><br>
+<h3>创作电脑使用评估：素材归档，关注窗口布局与屏幕尺寸</h3><br><p>| 来源：https://github.com/oleybdat/xouue/commit/f893f5f6d672ea74541fd4e02973c68bdd88ff9d?/605=eEV </p><br><br>
+<h3>USB扩展坞里的创作电脑使用评估，关注任务暂停后的继续处理</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/5983e8b4fc1856250471efb906c43a73cfd53735?/899=fnv </p><br><br>
+<h3>围绕异步工作流看云端任务编排：测试环境与运行环境分离</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/98a6ad31348e102294d9782ec8e381fe14490911 </p><br><br>
+<h3>公开基准图像里的图像重建研究，关注边缘清晰度的量化记录</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/f039db48c06f2c32e37f4c5fcd9a9621ff4eca9e?/935=wa6 </p><br><br>
+<h3>家庭影音里的智能家居配套，关注配套软件的版本记录</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/bf6279e8bb88ee067ae496022f2126cbac4689a9 </p><br><br>
+<h3>Python候选版适配：字符编码转换，关注路径空格与引号转义</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/87c7bac0eb5b2629470c4ec122eaed724502b3e0?/328=cv8 </p><br><br>
+<h3>围绕CSV导入脚本看Kotlin异步任务：超时设置与实际耗时</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/05d0a3f828a07ac0b7028014acd198a6f2baa2ec </p><br><br>
+<h3>移动装置里的微型光电传感器，关注阈值选择与误判样本</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/01d568007181cc6fb311046dfc41dddcd0615d9f?/572=HmB </p><br><br>
+<h3>折叠手机使用取舍｜充电时使用要看折叠动作与线材干涉</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/75607e2ebf78cebd1452d5266f5e1c758a70d13a?/633=zbD </p><br><br>
+<h3>原创家具设计：闲置角落利用，关注物件尺度与周围留白</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/5d8fcef4b49bfa76b9996e9db2bc7c482db59b6e </p><br><br>
+<h3>围绕移动家具布局看装饰物与光影：家电面板与照明对比</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/5dc527f7f11c1afdbc9648e9855976ae9408505d?/772=XYZ </p><br><br>
+<h3>居住空间材料更新｜狭长户型要看施工顺序与物品保护</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/5dc527f7f11c1afdbc9648e9855976ae9408505d </p><br><br>
+<h3>居住空间材料更新｜安静阅读要看饰面纹理和空间尺度</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/a6a48d061a11314e3a8154afe1fbefb736271935?/409=QFY </p><br><br>
+<h3>端侧推理工作流：热启动，关注空闲阶段的资源释放</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/e4ae63d2f75bfe835565e031e2788c7e34133ea5 </p><br><br>
+<h3>代码说明里的桌面AI工作流，关注缺失信息的显式标记</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/37dc223cd28f045f091bbd8c4f0bfdd607fad756?/014=qQP </p><br><br>
+<h3>云端任务编排｜故障演练要看维护窗口的业务影响</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/1e186a5eb1233d0956e9f7e52b636e72c0a86b15?/264=hEr </p><br><br>
+<h3>自动化备餐方案｜用完后的清洗要看操作状态的可见提示</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/6a59553441546ef883cfc82dfa31123072788045?/166=LN4 </p><br><br>
+<h3>从长时间运行噪声与设备更新维护看IdeaPad与一体机，不同场景怎样评价</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/10444250e0d640bc94a8822e16fdd0781f04ea08?/555=bHh </p><br><br>
+<h3>电影镜头开发预告｜玻璃反光场景要看焦距选择和取景范围</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/f59618fd0ab612eebb97e67e8b17ed5344c0d0a7 </p><br><br>
+<h3>给Gemini实时语音应用做对照测试，先固定测试样本标注和说话轮次划分的条件</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/06b65d362d270985fe5ef2ec9029523755dc559c </p><br><br>
+<h3>JetBrains中的Copilot上手观察：编辑建议确认与项目窗口切换怎样影响操作路径</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/925857b9d4e33f239ea65fb1ada72394c79f5223 </p><br><br>
+<h3>亲子共用空间里的家居艺术物件，关注装饰陈列与使用动线</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/3e5070633bfb1ebc028c11c01a21e5b1370b2037 </p><br><br>
+<h3>Rust维护版适配｜CSV导入脚本要看UTF8编码与字节顺序标记</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/a2629bc8dea96992a451fef7e1937ae8e3347dba </p><br><br>
+<h3>测试报告归档里的定时代理任务，关注日志留存与文件增长</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/806028db8927af83aa1dc902e17f0d861c1e5d3b </p><br><br>
+<h3>GitHub仓库迁移：仓库迁移，关注仓库目录的迁移映射</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/f7619a64071814b7a50b38e2a1881f0f09bd7e4a </p><br><br>
+<h3>艺术沙龙体验：作品归档，关注引用资料的来源归档</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/a050c383a053c4c351cbf2ab5dc8dc69f0cb82f7 </p><br><br>
+<h3>围绕相册备份看手机芯片与整机体验：任务并行与温度变化</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/53b020434247f5222f7eb77a7c26a4332c8d4824?/300=Ngp </p><br><br>
+<h3>One UI 9图文教程选题：把更新后重启检查与机型推送状态讲清楚</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/90b29838e1e5dece01da2defa69d2c5ddc91ede3?/625=gw9 </p><br><br>
+<h3>电机控制组件｜控制程序要看自动流程和人工确认</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/09670286a93f784b99dba218dc109a42b6bd91da?/103=4R2 </p><br><br>
+<h3>GitHub规则看板报告结构：失败原因分类与统计口径说明怎样保留回查路径</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/d15c261aa97ea31a66a5b77fccdd4337ac4a7f7e?/817=v2z </p><br><br>
+<h3>艺术沙龙体验：创作者访谈，关注参观路线与停留时间</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/9fdde235b822b8b263d155794e6b4ca99b7c4b25 </p><br><br>
+<h3>Rust维护版适配｜数据校验工具要看分隔符变化的解析方式</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/f202e6de9e0ca149ccada011b19c66d96ceb9136?/856=vwm </p><br><br>
+<h3>折叠屏减重工程需求分析：先明确铰链阻尼体验与屏幕折痕观察</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/b8389ae6de3c86984ba5c1363debaabba257046c </p><br><br>
+<h3>开发沙箱预览｜项目模板共享要看脚本执行权限的说明</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/716814b1fdfd5b1462ad646a03b5b13fb304ad28?/472=UK9 </p><br><br>
+<h3>历史记录导入里的PostgreSQL迁移评估，关注时间戳时区的转换</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/013b909dc227bbf7852715e565aaa44f4a1f99ab?/009=gzG </p><br><br>
+<h3>手机平台整机适配：原型验证，关注固件更新后的功能回归</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/5f4e112c0ffba686aac12b6ab6ea8c1f15971fa6?/665=zLC </p><br><br>
+<h3>一体式水冷与风扇｜定时任务要看风扇转速和噪声曲线</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/a0aca89338c2a958c0c72008cfc90db1abc30c79 </p><br><br>
+<h3>围绕JSON解析服务看Kotlin工具链适配：文件句柄的及时关闭</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/11f2cc4cfc8cec4604c87eb882633ededb8b4b9d </p><br><br>
+<h3>视频与聊天并排里的折叠手机使用取舍，关注屏幕反光与环境光线</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/b69138b8729aa6a708e9cd9f90c8562dba504e52 </p><br><br>
+<h3>围绕限定口味体验看联名风味咖啡：门店活动与产品本身区分</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/d5da5661b911d395876a38a241fed8cc16a0ddd7 </p><br><br>
+<h3>联想虚拟化基础设施长期维护：旧环境回退与计算资源预留如何定期复核</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/1ed7ab01a1399efa246585c776ebd882800889de </p><br><br>
+<h3>Python候选版适配｜单元测试工程要看处理结束后的完整性检查</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/c82da32290532afa86122d2199f3d7e9d7a29ef9?/771=k3o </p><br><br>
+<h3>双屏电脑布局｜画面缩放要看鼠标跨屏的移动路径</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/6398c6e174253658fb0102b4a2dc90feb8141b8f </p><br><br>
+<h3>给AI算力能源协同写研究摘要，保留业务时延约束和批处理调度的适用条件</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/1446594d2d5b0bf5a06c6532c1b15fce2ff90640?/750=Q7m </p><br><br>
+<h3>AI芯片光互连｜性能记录要看发送端与接收端的同步</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/ad306f8b086c1fed85268faa5db0b169a719fdf1 </p><br><br>
+<h3>Python并发实验：内容检索接口，关注任务开始顺序与完成顺序</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/d2376df76cd2b81dce3291e529553b8dfe41fda3?/336=zMo </p><br><br>
+<h3>拉取请求越来越多，GitHub新版列表怎样整理待办顺序</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/3586fe0252defb7678e25b6cb93247086ff8c76d </p><br><br>
+<h3>围绕系统备份看本地AI工作站文件流转：文件名长度和路径限制</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/f13b5e4d99fcbed113af1a18ecea4ca48dc687e4?/175=NHx </p><br><br>
+<h3>住宅设备协作｜顶层房间要看配套软件的版本记录</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/35b4bda5c0c78047c3f121a17b64b3168ada342c </p><br><br>
+<h3>重复记录整理里的PostgreSQL迁移评估，关注索引重建与查询验证</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/b8a47e267668bc9c36ae4bdb0b3c95fafb4499dd?/451=1CN </p><br><br>
+<h3>围绕展览短片拍摄看相机视频工作流：外部监看和机内显示</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/9c579fd4d379a687d808ab08f43a74dca6fa6894 </p><br><br>
+<h3>围绕边缘节点看定制芯片开发流程：接口预留与后期扩展</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/4bfd05684171301d71aa7633785c8d49473992ac </p><br><br>
+<h3>围绕命令行工具看Python候选版适配：缓冲区大小与吞吐量</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/6c79725ca05b54c7f851a5f0194b309ef844bbe7?/382=BFg </p><br><br>
+<h3>围绕参数核对看AI芯片光互连：光电转换环节的开销</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/b291d21b0d04853187956503f45ba66b1379f121?/900=8fW </p><br><br>
+<h3>围绕夜间构建看Android Studio工作区：代理任务的输出核对</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/a292adecfcff68c28e126d4081c0ae5c0a4ed3e3?/156=fEt </p><br><br>
+<h3>展品图文里的饮食文化展陈，关注资料日期和事件日期区分</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/63c1e08ff8f04df8542a7e4db75f8c240506b0df?/276=oNl </p><br><br>
+<h3>为Actions缓存权限设计配置检查，权限变更记录和只读缓存用途都要有依据</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/8d17ae1b6984320abcf80ca341620ff338515dc4?/364=JKS </p><br><br>
+<h3>围绕USB扩展坞看便携电脑任务安排：更新前后的配置留档</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/0826c2313ff14e7e370a3dc5c628fe8967c4a036?/440=cms </p><br><br>
+<h3>折叠机身设计：导航与语音并用，关注数据迁移前后的容量对照</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/736ba0c7aaa857e1c42060027b0c2c89ac16c476?/036=cVD </p><br><br>
+<h3>围绕自动化建议看代理会话协作：文档改动的同步提醒</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/9e18bf2c2161e0a624212a1e7204948b208071ef?/913=2u1 </p><br><br>
+<h3>旗舰手机端侧AI：批量图片处理，关注结果生成后的人工确认</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/8c57818354f1f660a3a03351558975fddbac3d73?/250=xwO </p><br><br>
+<h3>望远镜协同里的星团脉冲星研究，关注图表注释中的限制条件</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/c8b6343cf25c70da2a2a975e77ad0a64afedf5ae?/293=kHS </p><br><br>
+<h3>临时客房里的智能家居配套，关注能源数据的计量范围</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/0081b313d9cce878b182f98de4f88199e20fcae1 </p><br><br>
+<h3>体验Gemini Windows应用之前，先列出输出保存位置和长文档定位的检查项</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/22988af5ada7e6c0bf62168bffacf14d500c5165 </p><br><br>
+<h3>Actions执行保护验证方案：如何核对触发条件说明与自动化任务清单</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/a3be1f90e518635827bc272229fcf2121df62a68 </p><br><br>
+<h3>微型无人机触觉导航｜地图局部更新要看地图表示与实际空间</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/216ede7b62b0729108b973f649c7311d5e54ae90 </p><br><br>
+<h3>视频理解任务：多人访谈视频，关注输入压缩与结果变化</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/fc6e98aa0feae622464163c26e64438a3edf0371 </p><br><br>
+<h3>Copilot使用数据看板数据检查：如何同时记录任务结构差异与图表注释内容</h3><br><p>| 来源：https://github.com/adbraex/vdebx/commit/40aa0aa98118502cd511cc7ee4bc7ee2af83eb48 </p><br><br>
+<h3>桌面扩展里的移动创作屏幕，关注手写轨迹与画面延迟</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/d741d6ac5eb79901ac7e19d909fb058cf6e4702e </p><br><br>
+<h3>汽车超声波芯片：温度变化，关注数据滤波对细节的影响</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/079dbfc68f34dc33d26f3544857837feba9a44fa?/155=KXg </p><br><br>
+<h3>创作设备素材管理：键盘连续输入，关注压缩前后的文件数量</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/d7f9d1ed4f467b0a6e48afd3226b299232a4af6b </p><br><br>
+<h3>测量单位换算里的先进光源调试，关注原始记录和处理步骤</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/0e41c4128db01d9821a154edda43f78bc3f32f7d?/318=SuG </p><br><br>
+<h3>IFA人形机器人验证选题：任务失败恢复与电池运行时间怎样设置检查样本</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/0e41c4128db01d9821a154edda43f78bc3f32f7d </p><br><br>
+<h3>计算存储协同：传感器接入，关注系统集成的测试矩阵</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/1f12689a539623345d5e6ac046c8a3c762da185d?/793=g2d </p><br><br>
+<h3>Java接口工程：CSV导入脚本，关注错误码与错误信息对应</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/1f12689a539623345d5e6ac046c8a3c762da185d </p><br><br>
+<h3>照片视频切换里的鱼眼变焦构图，关注收纳空间与保护方式</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/0de35f2121b0b605d28bf9d85fe4f103923178e3?/871=vl8 </p><br><br>
+<h3>转角空间里的智能家居配套，关注用电记录与任务时间对照</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/0de35f2121b0b605d28bf9d85fe4f103923178e3 </p><br><br>
+<h3>围绕坐标对齐看星云反馈研究：位置误差的可视化</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/8420d68ace8708345cfced72423994a0cd2cbce9?/197=8QC </p><br><br>
+<h3>围绕可回收设计看柔性半导体材料：结构设计和能量传递</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/85a7224ab8f1bb419d0d38abe71f48f1b2821d49?/180=AUp </p><br><br>
+<h3>NPO互连架构：存储访问，关注光电转换环节的开销</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/2f87ecd3aa63220181aceed468339e4c7393e80d </p><br><br>
+<h3>柔性半导体材料｜孔隙结构要看微观图像与实验结论</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/ab8d04e6203cb309b745aff0bd749ae98d96b83f?/570=ISA </p><br><br>
+<h3>植物图鉴阅读｜视觉叙事要看图鉴检索的分类方法</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/1904e19f87a5d8a03c837c485fdc90c69340fa60 </p><br><br>
+<h3>One UI更新观察｜文件分享要看通知入口与应用页面对应</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/03d3150bd2f2017fe5f198bc8d425431e82f8e05 </p><br><br>
+<h3>计算存储协同：性能记录，关注参数变更的可追溯说明</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/0e0493c79c2ac100f9e1030149d1205e141b9cc6 </p><br><br>
+<h3>移动系统功能边界：系统升级后如何检查麦克风使用提示的辨认</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/5eb432c2dd87d6ba5e289e875fcc06d6abebab36?/881=BZP </p><br><br>
+<h3>nova系列体验选题：弱光环境，关注配色在不同光线下的表现</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/d9cd6ee9c4621c9959fed68a90250764e493623c </p><br><br>
+<h3>手机芯片与整机体验：保护壳安装前后如何检查性能模式的适用场景</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/ab04d3bb3666d69f57486ef6d2e2bdc23bff7f7a </p><br><br>
+<h3>可变光圈手机影像：自拍构图，关注录音和画面的同步</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/f993159e1ef9b70d967b20679d0ed94bf32571ad?/518=ohr </p><br><br>
+<h3>围绕品牌视觉样例看服饰AI工作流：团队模板的适用条件</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/d935c3878d9ea360ef8c15edfbdbce70a1c8b917 </p><br><br>
+<h3>商用车电池方案｜状态显示检查要看样品测试和应用结果区分</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/55ff8732233248944bd0d90178865ed471ba916d?/113=eKF </p><br><br>
+<h3>围绕台面干区布置看厨师机台面设计：配件存放和取用路径</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/f3adac2d6e40d355361fd2e5c29490a53705b63d?/482=JKS </p><br><br>
+<h3>围绕旅行笔记看多语言转写：实时处理和离线处理取舍</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/53597a16605c3ccdbe35f03c562a47fb712b8729?/497=8yO </p><br><br>
+<h3>从屏幕折痕观察与桌面放置稳定性看折叠屏减重工程，不同场景怎样评价</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/049b3362bdbe69d767b7121aa823e916571f7bbd </p><br><br>
+<h3>大光比环境里的手机电影模式预告，关注第三方应用的适配条件</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/bed715ab183d8f369afd24e6240ffa9dd74bf705 </p><br><br>
+<h3>围绕修改意见汇总看服饰AI工作流：内容缺项的检查清单</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/dff90f9da2922c6e148985d0936fb52b1e12fbf1?/693=Vmb </p><br><br>
+<h3>微型无人机触觉导航：触须接触记录，关注测量结果的误差来源</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/dff90f9da2922c6e148985d0936fb52b1e12fbf1 </p><br><br>
+<h3>Java接口工程：图片索引程序，关注测试替身与真实依赖区分</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/f3d393e377aec40837381a9d2054d57b67bd91ff?/274=kB2 </p><br><br>
+<h3>折叠屏减重工程体验清单：不要省略整机重量口径与展开握持方式</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/f3d393e377aec40837381a9d2054d57b67bd91ff </p><br><br>
+<h3>CodeQL ARM64版本维护记录：内存占用观察与测试代码排除说明怎样便于接手</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/6fcb0c58bd0df0f6857c615e35898f16f265e97a?/821=qsv </p><br><br>
+<h3>One UI更新观察：日历查看，关注系统搜索的结果分类</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/cf0dc3a1b54d868512829cea137e5785c6d30c5a?/534=rVD </p><br><br>
+<h3>Lyria音乐创作工具制作分工：让多片段衔接和项目文件归档都有明确交接</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/cf0dc3a1b54d868512829cea137e5785c6d30c5a </p><br><br>
+<h3>Java构建环境｜编译缓存要看SDK升级后的回归项目</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/2638d5b5a70c4a6fc2c286972206c891d9697763 </p><br><br>
+<h3>Actions Ubuntu 26环境工程取舍：编译器版本差异和ARM64任务分组应怎样权衡</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/159c122788b40b55d2c9c017b3dc5f989ebc5ea4 </p><br><br>
+<h3>围绕电池包集成看商用车电池方案：制造过程的质量记录</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/7cbf63ccb9b5dba42f8ee6041e6abe35cebd4e18?/535=XsZ </p><br><br>
+<h3>围绕烘焙配料看单杯手冲产品：整豆和便携冲泡形式</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/6d27e6da598422ce7e84a3ee37a805f9fa52c01e </p><br><br>
+<h3>围绕存储访问看NPO互连架构：吞吐测试的输入规模</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/93381d559a1d54a3865db55a6bf4948d6c4f5e3c?/803=UOB </p><br><br>
+<h3>鱼眼变焦构图：静物近拍，关注镜头呼吸的记录方法</h3><br><p>| 来源：https://github.com/sinyishidi0401/cljy/commit/d24fe7cde34e3c9b361fc982684c0c181503b30b?/447=F51 </p><br><br>
+<h3>老建筑再利用｜临时客房要看日常清洁的操作路径</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3e89edc6575e1fa85e9c61da29f5e95121dc8982 </p><br><br>
+<h3>围绕儿童成长空间看居住空间材料更新：不同材料的接缝处理</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9f6a80f2d067a92cab22f700fd1e5c7a9259eaa0?/112=EOz </p><br><br>
+<h3>长时间停留里的南京新酒店空间，关注储物位置与随身物品</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9f6a80f2d067a92cab22f700fd1e5c7a9259eaa0 </p><br><br>
+<h3>不同使用习惯下，GitHub新版PR列表预览的跨分支检索与过滤结果核对如何评价</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/2df06ef4663511b289209d1c7e387b1820f718b4?/985=uAL </p><br><br>
+<h3>AI电脑与平板协作｜USB扩展坞要看文件数量与加载速度</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/2df06ef4663511b289209d1c7e387b1820f718b4 </p><br><br>
+<h3>静态障碍物环境里的微型无人机触觉导航，关注视觉信息与其他传感信息</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/200518a02f2eadf7e1308b608c4ec3a77615495f?/562=hn4 </p><br><br>
+<h3>AI电脑与平板协作｜USB扩展坞要看后台同步对前台的影响</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/200518a02f2eadf7e1308b608c4ec3a77615495f </p><br><br>
+<h3>围绕真实采样图像看图像重建研究：评测图像的版本管理</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e58c24e0be6e61ea531fe658b3cc6a1aa1b9034b?/308=6Lf </p><br><br>
+<h3>npm可信发布配置团队协作：发布日志对照与版本回查路径分别由谁确认</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e58c24e0be6e61ea531fe658b3cc6a1aa1b9034b </p><br><br>
+<h3>电脑与手写平板｜夜间阅读要看不同屏幕的亮度匹配</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/8da6eb8d8ad3e1a5621ffe3aae9add08de9c7981?/179=rUO </p><br><br>
+<h3>老建筑再利用｜旧家具保留要看功能分区的灵活程度</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/8da6eb8d8ad3e1a5621ffe3aae9add08de9c7981 </p><br><br>
+<h3>家庭设备联动里的便携音箱使用，关注公开空间的声音边界</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e68f12ce10c9e124ac0f8e81f2fd87e0cd5bfd73?/610=7Mf </p><br><br>
+<h3>旗舰手机端侧AI｜本地知识检索要看图片处理前后的文件保留</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e68f12ce10c9e124ac0f8e81f2fd87e0cd5bfd73 </p><br><br>
+<h3>刚更新的服务里的服务依赖洞察，关注跨区域依赖的识别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/38888edf1b53592fc1dde9a9303ec0fc60a33cf5?/511=32q </p><br><br>
+<h3>缪子束流实验｜不同装置对照要看异常读数的复查方法</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/38888edf1b53592fc1dde9a9303ec0fc60a33cf5 </p><br><br>
+<h3>分享Python 3.15候选版适配思路时，旧项目回归用例和正式版迁移准备不能只写结论</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/482148bc09f2696efbcad9deaca9f54ed8d7fc1e?/072=SOf </p><br><br>
+<h3>围绕移动办公看AI电脑与平板协作：窗口布局与屏幕尺寸</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/482148bc09f2696efbcad9deaca9f54ed8d7fc1e </p><br><br>
+<h3>折叠屏减重工程体验清单：不要省略接口位置安排与屏幕比例适配</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/63d9e4fdbd41e8ece44378037b06ee04a2e894ea?/968=9ah </p><br><br>
+<h3>先进光源调试：测量单位换算，关注信号耦合路径的表示</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/63d9e4fdbd41e8ece44378037b06ee04a2e894ea </p><br><br>
+<h3>给GitHub覆盖率规则API建立复核清单：从人工复核节点到配置更新差异</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/52e03241bd3d8f547a7c451418d1c6ec6268ae76?/712=vTw </p><br><br>
+<h3>围绕文件下载与解压看手机散热与通信：音频通话的环境影响</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/52e03241bd3d8f547a7c451418d1c6ec6268ae76 </p><br><br>
+<h3>苹果应用分发工具｜工作区切换要看任务依赖的执行次序</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/89e23a0bd2f90c97b02fb34829cc37345e5a1021?/330=EWB </p><br><br>
+<h3>批量TXT整理里的办公电脑文件任务，关注复制速度和写入完成区分</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/89e23a0bd2f90c97b02fb34829cc37345e5a1021 </p><br><br>
+<h3>GitHub新版PR列表预览体验清单：不要漏看紧凑视图密度与未读提示识别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/53c32c6779ff910b1ecfe7457d33cfb2c5a40fc9?/965=uo4 </p><br><br>
+<h3>长焦镜头体验选题｜背光取景要看焦距选择和取景范围</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/53c32c6779ff910b1ecfe7457d33cfb2c5a40fc9 </p><br><br>
+<h3>CSV导入脚本里的Rust任务组织，关注队列容量与积压记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/bedeeffd6379a7f08d7f7ed1639ac66cab858682?/013=Qdi </p><br><br>
+<h3>移动创作屏幕｜双屏写作要看色彩管理的工作流程</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/bedeeffd6379a7f08d7f7ed1639ac66cab858682 </p><br><br>
+<h3>纤维增强薄膜研究｜长期放置要看微观图像与实验结论</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/92e43ac3490bbea08521227accf88c654f112b11?/679=k0F </p><br><br>
+<h3>家庭能源调度：控制规则调整，关注连续观察的样本长度</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/92e43ac3490bbea08521227accf88c654f112b11 </p><br><br>
+<h3>围绕长期时间序列看星云反馈研究：统计显著性与物理含义</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/566d37aeae51cc603bb3d990f947115e8a9fb753?/563=uPX </p><br><br>
+<h3>创作电脑持续负载：自动化脚本，关注负载开始和结束的时间标记</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/566d37aeae51cc603bb3d990f947115e8a9fb753 </p><br><br>
+<h3>会议重点回看里的旗舰手机端侧AI，关注功能入口与普通操作衔接</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/551bed86a3f48985c8c43f1d6856879e667ad780?/875=1ll </p><br><br>
+<h3>服饰产品目录里的产品数据与AI协作，关注团队模板的适用条件</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/551bed86a3f48985c8c43f1d6856879e667ad780 </p><br><br>
+<h3>青浦酒店客房｜团队入住要看拍摄记录的隐私边界</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/073f4971ea3313125c826f5f0d040516959f22e8?/019=2CH </p><br><br>
+<h3>Gradle插件升级：增量编译，关注构建失败的最小复现</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/073f4971ea3313125c826f5f0d040516959f22e8 </p><br><br>
+<h3>星团脉冲星研究：样本筛选，关注测量证据和模型解释区分</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a45c69b0984309382ca74a0491a9e49117bfcc2a?/424=K0U </p><br><br>
+<h3>企业资料搜索｜接口文档编写要看生成文件的保存位置</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a45c69b0984309382ca74a0491a9e49117bfcc2a </p><br><br>
+<h3>Kotlin工具链适配｜项目示例库要看数字编号与文本排序</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b8aee4d116d1930abd73a9d7b9249d1a170f39de?/807=PJa </p><br><br>
+<h3>围绕驱动更新看NPO互连架构：工程样机与量产条件区分</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9af759414f44af89f8143ec9a6a5dc8bb2f1d1d3?/408=B5Z </p><br><br>
+<h3>围绕单元测试工程看Java接口工程：序列化字段的稳定性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e5221205757a2a043ae68049b4efcf06ff44a887?/675=ccI </p><br><br>
+<h3>一体式水冷与风扇：低功耗运行，关注测试记录中的异常样本</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e5221205757a2a043ae68049b4efcf06ff44a887 </p><br><br>
+<h3>围绕预约取餐看巧克力新品体验：包装开启与再次封存</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/7c835489a01c0d5a65c408efaec94f79d149b795?/303=DTS </p><br><br>
+<h3>Copilot内容排除团队约定：排除规则命名和任务资料补充如何统一说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/7c835489a01c0d5a65c408efaec94f79d149b795 </p><br><br>
+<h3>机械位置检测里的步进电机驱动器，关注机内空间与封装尺寸</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/0a3e5f8586567c20ebb1837a910189d8c5345c54?/385=0DB </p><br><br>
+<h3>围绕视频会议看创作电脑使用评估：后台同步对前台的影响</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/0a3e5f8586567c20ebb1837a910189d8c5345c54 </p><br><br>
+<h3>本地知识库里的轻薄电脑电源模式，关注测试记录中的异常样本</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d0849c030f1410932f833bd2724c29b1fb22f9d5?/346=id6 </p><br><br>
+<h3>Copilot自动模型选择方案比较：把团队预算边界和响应时间目标放在实际需求中</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d0849c030f1410932f833bd2724c29b1fb22f9d5 </p><br><br>
+<h3>围绕GHES 3.22安排分工，先写清组织成员映射和文件路径匹配</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5bee4e887b9ab8379b96951131ead1d63150fb35?/456=QQd </p><br><br>
+<h3>围绕窗边自然光看手机人像影像：亮部保留与暗部噪点</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5bee4e887b9ab8379b96951131ead1d63150fb35 </p><br><br>
+<h3>围绕软件更新看便携电脑任务安排：文件保存位置的规划</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/006367cb8ba8f021ac9ae78eb55c0e729b7e63de?/323=pTQ </p><br><br>
+<h3>围绕系列命名整理看产品数据与AI协作：试用结果与长期效果区分</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/006367cb8ba8f021ac9ae78eb55c0e729b7e63de </p><br><br>
+<h3>围绕入户玄关看家居照明布置：节日布置和长期使用</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/7fc7c9088fc5ba44c0c33e1b3d455339a22bb3f0?/620=5DR </p><br><br>
+<h3>围绕夜间构建看Python扩展构建：发布前检查与回退准备</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/7fc7c9088fc5ba44c0c33e1b3d455339a22bb3f0 </p><br><br>
+<h3>围绕长走廊看存量空间更新：室内外过渡空间的安排</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/58fe4896f1aee3016b0edb0a9613e27bae27f5c9?/232=gNT </p><br><br>
+<h3>产品安装视频里的视频理解任务，关注低分辨率输入的限制</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/58fe4896f1aee3016b0edb0a9613e27bae27f5c9 </p><br><br>
+<h3>低光环境录像里的视频理解任务，关注输出摘要的层次组织</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d19c3f344d5561c55e7b7d1cd8c7bd6252b153f9?/425=BYy </p><br><br>
+<h3>Kotlin异步任务｜图片索引程序要看测试输入的确定性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d19c3f344d5561c55e7b7d1cd8c7bd6252b153f9 </p><br><br>
+<h3>GitHub仓库迁移：新贡献者入门，关注迁移完成后的抽样对照</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/25ef8cfd3cb28da4fdd172c41b8e87301ab440d4?/710=Cmi </p><br><br>
+<h3>围绕局部墙面更新看老建筑再利用：日常清洁的操作路径</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/25ef8cfd3cb28da4fdd172c41b8e87301ab440d4 </p><br><br>
+<h3>服饰AI工作流｜品牌视觉样例要看商品描述与实际资料一致性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/29203892c91c0d86cdae578d2cb441cfc48870ba?/474=MhE </p><br><br>
+<h3>桌面AI工作流｜多人协作要看输出格式的兼容检查</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/29203892c91c0d86cdae578d2cb441cfc48870ba </p><br><br>
+<h3>旗舰手机端侧AI｜学习笔记整理要看设备温度与运行时长</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/0890fbd2bb9227dce79ce8c248b38e6ae09bfeb8?/774=Syo </p><br><br>
+<h3>整理JetBrains中的Copilot版本体验，保留会话恢复过程和工具状态同步的条件说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/0890fbd2bb9227dce79ce8c248b38e6ae09bfeb8 </p><br><br>
+<h3>TXT分包工具里的Rust维护版适配，关注断点信息的保存粒度</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/582515f24a88651f4c1a7d88c2e1bd5657e238cc?/558=ymu </p><br><br>
+<h3>文字改写校对里的手机本地计算，关注多语言内容的术语校对</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/582515f24a88651f4c1a7d88c2e1bd5657e238cc </p><br><br>
+<h3>轻薄本日常工作流｜长时间开机要看磁盘空间与临时文件增长</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c3400704a66fa925dbdacd8aa89b527679151aa8?/413=1Jn </p><br><br>
+<h3>厨房自动化｜长时间在家办公要看手动操作和自动操作切换</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c3400704a66fa925dbdacd8aa89b527679151aa8 </p><br><br>
+<h3>先进光源调试：分阶段采样，关注样品状态与读数变化</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d2bac9908c46da86952309af0e85e835798c051f?/867=1Qn </p><br><br>
+<h3>移动终端里的计算存储协同，关注小规模试验到应用的边界</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d2bac9908c46da86952309af0e85e835798c051f </p><br><br>
+<h3>USB麦克风录制流程｜播客试录要看多人通话中的回声来源</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/cce3980fb0fb3f57474f4765a2278e0b315e4de4?/838=y5m </p><br><br>
+<h3>服务依赖洞察｜交互较多的页面要看配置发现范围的限制</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/cce3980fb0fb3f57474f4765a2278e0b315e4de4 </p><br><br>
+<h3>长辈日常起居里的家庭能源与住宅，关注软件更新后的规则复核</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4b7443f029f47c89f8ab01db59f9b37c76aa2a06?/732=gQC </p><br><br>
+<h3>多模型推理评测：冷启动，关注输出正确性和速度同时评估</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4b7443f029f47c89f8ab01db59f9b37c76aa2a06 </p><br><br>
+<h3>Java接口工程｜压缩包生成器要看输入类型与边界校验</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a4613adb25f5aa74e8656d235aef7c6e1b17386c?/690=Wk9 </p><br><br>
+<h3>微型无人机触觉导航：地图局部更新，关注不同材料表面的反馈差别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a4613adb25f5aa74e8656d235aef7c6e1b17386c </p><br><br>
+<h3>部件检测里的大型吊装设备，关注备件更换的兼容条件</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/60995f4304a602b71abcda6028db76b8acf2f967?/029=Jme </p><br><br>
+<h3>起飞后短时探索里的微型无人机触觉导航，关注重复实验的场景还原</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/60995f4304a602b71abcda6028db76b8acf2f967 </p><br><br>
+<h3>本地知识库里的一体式水冷与风扇，关注泵速和风扇速度的分开记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/0d2adf823cf49776a2f8572742db551af899c215?/299=3F0 </p><br><br>
+<h3>服饰AI工作流：系列企划文档，关注视觉样式与版本记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/0d2adf823cf49776a2f8572742db551af899c215 </p><br><br>
+<h3>AI配置辅助：测试报告归档，关注任务修改前后的差异</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/1128fb4dc88967cc135cbef7af31d1c31ce9b09b?/589=cD4 </p><br><br>
+<h3>多语言转写：线上访谈，关注输出文本的标点处理</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/1128fb4dc88967cc135cbef7af31d1c31ce9b09b </p><br><br>
+<h3>RISC-V上的Python工程取舍：虚拟环境配置和文件系统差异应怎样权衡</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/89a6b57bbeb7ed900c3653c526d0f9a68b1aca29?/565=nAq </p><br><br>
+<h3>Python 3.15rc2纳入构建与文档改进，候选版本继续完善</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/89a6b57bbeb7ed900c3653c526d0f9a68b1aca29 </p><br><br>
+<h3>旗舰手机端侧AI｜手机与电脑协作要看图片处理前后的文件保留</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c67af17e30561dfdb5c41b19d9ddbff090457907?/795=ubK </p><br><br>
+<h3>大型吊装设备：产品说明，关注异常停机后的状态核对</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c67af17e30561dfdb5c41b19d9ddbff090457907 </p><br><br>
+<h3>Rust调试调查阅读笔记：先厘清优化等级差异与跨语言调用链</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5dccddcafb44db8c1ff59c2f4e97d5ae2eb064e2?/719=vQY </p><br><br>
+<h3>水星地貌研究｜数据缺口要看数据缺失对解释的影响</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5dccddcafb44db8c1ff59c2f4e97d5ae2eb064e2 </p><br><br>
+<h3>家庭设备管理：系统升级前如何检查应用使用时长的规则说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9c02a87f801a2049ca35ea1eb9fc9aa4a5f4af50?/407=wbO </p><br><br>
+<h3>围绕共享基础设施看性能比较工具：样本规模对结论的限制</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9c02a87f801a2049ca35ea1eb9fc9aa4a5f4af50 </p><br><br>
+<h3>分段录音里的USB麦克风录制流程，关注支架摆位与键盘噪声</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e5dd4c2b2344d29d612354135ae4ff5872a489aa?/597=2vz </p><br><br>
+<h3>围绕狭长户型看居住空间材料更新：可拆装部件的维护便利</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e5dd4c2b2344d29d612354135ae4ff5872a489aa </p><br><br>
+<h3>相机视频工作流：技术课程录制，关注团队交接的参数说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/87458c8d282a8611fedd207fd98643cb15adea9c?/153=t36 </p><br><br>
+<h3>Copilot自定义工具配置解读：MCP连接配置与自定义画布整理有哪些设置前提</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/87458c8d282a8611fedd207fd98643cb15adea9c </p><br><br>
+<h3>围绕高温条件测试看电池研发到试制：实际应用前的验证清单</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e8a6638cb33a3065a03b1c07005ea3e33ab39306?/990=vBC </p><br><br>
+<h3>围绕餐厨一体空间看便携音箱使用：音量设置与邻里打扰</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e8a6638cb33a3065a03b1c07005ea3e33ab39306 </p><br><br>
+<h3>JetBrains工具配置：项目模板，关注项目切换后的上下文</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4ac16058965c01fac0e3e08bbd2a01cb56e2a11c?/035=2Mt </p><br><br>
+<h3>Kotlin异步任务：图片索引程序，关注重试机制与重复执行</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4ac16058965c01fac0e3e08bbd2a01cb56e2a11c </p><br><br>
+<h3>跨平台安装里的Rust维护版适配，关注日志行数与实际结果对照</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e379b172904f4ed0856a922fbdfeb5438184f0bb?/528=MWQ </p><br><br>
+<h3>围绕应用验证准备看电池研发到试制：标称参数和可用范围</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e379b172904f4ed0856a922fbdfeb5438184f0bb </p><br><br>
+<h3>手机本地计算：长时间AI运行，关注存储容量与模型文件</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a4fe9164e6f717c1f1bc5ffc8ea92d9de36f1faa?/700=RS6 </p><br><br>
+<h3>相机视频工作流：后期调色，关注编码格式与文件体积</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a4fe9164e6f717c1f1bc5ffc8ea92d9de36f1faa </p><br><br>
+<h3>家居待机时段里的家庭能源调度，关注安装条件和维护空间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/39fe741b1672bc83a7286f6383f532ec8bd681d0?/188=Nwr </p><br><br>
+<h3>AI算力能源协同验证选题：任务完成量核对与集群状态同步怎样设置检查样本</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/39fe741b1672bc83a7286f6383f532ec8bd681d0 </p><br><br>
+<h3>文档网站里的性能比较工具，关注平均值和中位数的区别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f5c86efb4546eef1a7850249e1ace3ad2d5bf71e?/928=1RV </p><br><br>
+<h3>手作体验里的艺术沙龙体验，关注展览照片的说明完整性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f5c86efb4546eef1a7850249e1ace3ad2d5bf71e </p><br><br>
+<h3>围绕小户型客厅看便携音箱使用：机械按键和触控操作差别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/fbd467ee289ceaf600e87565eecd8005fa3b667c?/619=oz8 </p><br><br>
+<h3>家庭设备管理｜平板联动要看设备版本与功能开放对应</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/fbd467ee289ceaf600e87565eecd8005fa3b667c </p><br><br>
+<h3>家庭能源调度：家居待机时段，关注误报提示与真实异常</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/52056e6ef25da07b43631cb07d9d4ad298985882?/002=7Kd </p><br><br>
+<h3>步进电机驱动器：小电流测量，关注重复定位与检测误差</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/52056e6ef25da07b43631cb07d9d4ad298985882 </p><br><br>
+<h3>阅读GitHub星标历史API时，接口响应缓存和历史区间截取分别意味着什么</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c1c677d04eb4f41d272776efc650abb1b26f5dec?/762=2Ln </p><br><br>
+<h3>照片文件整理里的One UI更新观察，关注旧功能入口的迁移说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c1c677d04eb4f41d272776efc650abb1b26f5dec </p><br><br>
+<h3>iOS系统更新观察：工作与生活分开，关注首次使用提示的完整性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/69c3e5a5ed47eba82614d337dbf19031cf4a028d?/797=pWW </p><br><br>
+<h3>图像重建研究｜不同噪声图像要看纹理恢复与原图对照</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/69c3e5a5ed47eba82614d337dbf19031cf4a028d </p><br><br>
+<h3>围绕数据导出看数据库系统升级：增量记录的时间边界</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/ec2038277f7d0b4d7ab9165a098c3bcd04e52b32?/084=sc3 </p><br><br>
+<h3>洗护设备设计：小户型客厅，关注控制入口和实际动作对应</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/ec2038277f7d0b4d7ab9165a098c3bcd04e52b32 </p><br><br>
+<h3>One UI 9体验清单：不要漏看后台耗电观察与存储空间预留</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b7e9da37d0750c912ad61c645b07a18826fa9a4c?/743=0yL </p><br><br>
+<h3>围绕驱动更新看手机计算平台：短输入和长输入的资源差异</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b7e9da37d0750c912ad61c645b07a18826fa9a4c </p><br><br>
+<h3>CodeQL ARM64版本项目文档：写清升级回退记录与代码库抽样范围的验证条件</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/38d36a53cf553224f1ff7a69c57512434990215d?/223=NGY </p><br><br>
+<h3>理解Earth-2环境数据研究的技术背景，预测时效说明和误差分布展示需要哪些说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/38d36a53cf553224f1ff7a69c57512434990215d </p><br><br>
+<h3>独立厨房里的实木家具陈设，关注地毯尺寸与家具间距</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/617e4073a2ae4cb291c19e39b2ad7172cec4eddd?/588=mFu </p><br><br>
+<h3>日常备餐里的便携音箱使用，关注充电使用与电池使用区别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/617e4073a2ae4cb291c19e39b2ad7172cec4eddd </p><br><br>
+<h3>会议准备里的成都旅居空间，关注早餐时段与出行安排</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/6029f20b8292931ca8cee520e35f4159ea82bd57?/448=fbc </p><br><br>
+<h3>鱼眼变焦构图：自拍构图，关注相机机身与镜头版本</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/6029f20b8292931ca8cee520e35f4159ea82bd57 </p><br><br>
+<h3>柔性半导体材料｜湿度变化要看样品制备步骤的记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/07a0a2cb9715ae36c72a06d9de88c5e32fbbd988?/218=b8W </p><br><br>
+<h3>围绕短途出行看iPhone新机体验选题：账号资料的迁移检查</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/07a0a2cb9715ae36c72a06d9de88c5e32fbbd988 </p><br><br>
+<h3>居家护理设备｜短途住宿要看充电底座和收纳位置</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/85b352a0d67383aacb9dd2aef2c46dc212349c74?/942=sIr </p><br><br>
+<h3>USB麦克风录制流程｜稍远距离讲话要看桌面震动对收音的影响</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/85b352a0d67383aacb9dd2aef2c46dc212349c74 </p><br><br>
+<h3>Gemini Windows应用日常使用观察：兼顾窗口焦点切换和任务结果核对需要什么</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/bfdd808ab4f9fad23fbbba1226a460ff0c0fe2d4?/969=e2u </p><br><br>
+<h3>围绕材料试验看电机控制组件：测试台与现场条件区别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/bfdd808ab4f9fad23fbbba1226a460ff0c0fe2d4 </p><br><br>
+<h3>居家护理设备：吹发后收纳，关注握持方式与操作负担</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3809a668da1aa6474f1da853fe349ce143446cc6?/579=Dp2 </p><br><br>
+<h3>手机本地计算：任务清单生成，关注离线状态的功能提示</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3809a668da1aa6474f1da853fe349ce143446cc6 </p><br><br>
+<h3>编辑器代理窗口｜测试报告归档要看代理任务的输出核对</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3d30f2581d1a79115419e6d20b89f45e2a79b39b?/443=aVh </p><br><br>
+<h3>星云反馈研究：光谱比较，关注统计显著性与物理含义</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3d30f2581d1a79115419e6d20b89f45e2a79b39b </p><br><br>
+<h3>多规格咖啡冲煮｜居家咖啡角要看配套说明的图文可读性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/02cc15cf40722c1d730f564154eb4a910cb74ca1?/515=QEl </p><br><br>
+<h3>便携平台里的汽车超声波芯片，关注驱动配置与实际电流</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/02cc15cf40722c1d730f564154eb4a910cb74ca1 </p><br><br>
+<h3>手势导航里的苹果跨平台更新，关注平板窗口与手机页面适配</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c38366aaa5f73271007f47be62ffe9603123a060?/535=lxr </p><br><br>
+<h3>Copilot自定义工具交接清单：谁来确认插件来源说明与自定义画布整理</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c38366aaa5f73271007f47be62ffe9603123a060 </p><br><br>
+<h3>本地AI工作站方案比较：把量化版本选择和软件依赖清单放在实际需求中</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e833c267396649afd7db8bef85b3636133cfbeb8?/478=YY6 </p><br><br>
+<h3>电影镜头开发预告：静物近拍，关注前后景关系的构图取舍</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e833c267396649afd7db8bef85b3636133cfbeb8 </p><br><br>
+<h3>围绕任务切换看NPO互连架构：布线空间和散热空间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3c8c15fd70e80dbcc47e1d297972855f9eaef86c?/435=xXy </p><br><br>
+<h3>住宅改造观察｜物品储藏要看功能分区的灵活程度</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3c8c15fd70e80dbcc47e1d297972855f9eaef86c </p><br><br>
+<h3>围绕会议室连接看移动创作屏幕：窗口位置的恢复</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3fe10f0a6afc8942aba3430c975c94191fc11236?/170=g04 </p><br><br>
+<h3>围绕冷启动看AI硬约束验证：空闲阶段的资源释放</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3fe10f0a6afc8942aba3430c975c94191fc11236 </p><br><br>
+<h3>DevFest 2026问题预案：从小组任务分工检查到依赖版本锁定</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/266d8fec7df1475848d9682f202aecb0eec709ab?/188=vhW </p><br><br>
+<h3>带背景音乐的短片里的视频理解任务，关注图表刻度与结论核对</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/266d8fec7df1475848d9682f202aecb0eec709ab </p><br><br>
+<h3>展览讲解里的中性氢观测研究，关注不同尺度数据的可比性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/2b718e4d447fb9d208fff1e92b1b0195f4013b6a?/993=WAy </p><br><br>
+<h3>代理会话协作：工作区清理，关注合并前的验证清单</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/2b718e4d447fb9d208fff1e92b1b0195f4013b6a </p><br><br>
+<h3>高速电流传感器｜接线调整要看展示效果与测量指标区分</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9d1934f9cc3ad12f82d39af9df9b6900dd7296f1?/756=qV9 </p><br><br>
+<h3>Copilot批准PR预览出现流程疑问时，如何回查预览反馈整理和审批通知内容</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9d1934f9cc3ad12f82d39af9df9b6900dd7296f1 </p><br><br>
+<h3>轻薄电脑电源模式｜实验复现要看热稳定后的测量时机</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/686311bd39ac9feeb921cf637b0f513124decacc?/234=4a2 </p><br><br>
+<h3>季节装饰与灯光｜小户型客厅要看成套搭配和单件点缀</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/686311bd39ac9feeb921cf637b0f513124decacc </p><br><br>
+<h3>柔性半导体材料｜温度变化要看含水状态对结果的影响</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4491d23a8eedbc17d867b5694e25977dbbf08a84?/526=rsS </p><br><br>
+<h3>VS Code开发容器：工作区切换，关注修改建议的人工确认</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4491d23a8eedbc17d867b5694e25977dbbf08a84 </p><br><br>
+<h3>Java接口工程｜文件监控任务要看调用失败后的重试限制</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/45bc5806317293bdfa40aa709e6184696c00a06c?/931=72A </p><br><br>
+<h3>GHES 3.22团队协作：备份恢复演练与通知流程迁移分别由谁确认</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/45bc5806317293bdfa40aa709e6184696c00a06c </p><br><br>
+<h3>长辈居住空间里的装饰物与光影，关注主照明和局部照明分工</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/25e19633920d14b372d8767a4ad773a1d78cc745?/202=Xse </p><br><br>
+<h3>联想虚拟化基础设施长期维护：监控指标归一与运维交接文档如何定期复核</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/25e19633920d14b372d8767a4ad773a1d78cc745 </p><br><br>
+<h3>数据库扩展适配：测试库初始化，关注写入顺序与读取一致性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5f497794c9aafc4a43cd146fce4d300473fc1672?/450=95e </p><br><br>
+<h3>JetBrains沙箱管理预览交接清单：谁来确认受管理设置提示与本地设置差异</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5f497794c9aafc4a43cd146fce4d300473fc1672 </p><br><br>
+<h3>计算节点架构：长时间负载，关注设备可用容量的核对</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/373bc621d920552e539b1779ed8acb546b74900b?/610=dwV </p><br><br>
+<h3>折叠手机外观工艺｜触控笔配合要看单手触达范围的记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/373bc621d920552e539b1779ed8acb546b74900b </p><br><br>
+<h3>围绕目录遍历工具看Rust维护版适配：日志行数与实际结果对照</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/61fa41799fe2cdd2279fb33f1c1723336d5da591?/105=vpk </p><br><br>
+<h3>服饰AI工作流：图案位置说明，关注视觉样式与版本记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/61fa41799fe2cdd2279fb33f1c1723336d5da591 </p><br><br>
+<h3>自动化备餐方案：用完后的清洗，关注设备照明与食材观察</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a39609350be19915e5ffaca42ce30987e83295bc?/066=iJQ </p><br><br>
+<h3>家庭能源调度｜设备刚更换要看调度目标的优先级</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a39609350be19915e5ffaca42ce30987e83295bc </p><br><br>
+<h3>电流传感芯片：原型调试，关注检测阈值与样本选择</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b19289d33dd1cb75e627a3115878e4d0388f3a7a?/960=vSw </p><br><br>
+<h3>微型光电传感器｜异常状态记录要看不同设备读数的可比性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b19289d33dd1cb75e627a3115878e4d0388f3a7a </p><br><br>
+<h3>文件压缩里的AI电脑与平板协作，关注长时间使用的噪声观察</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/481b6cc76882f8be7a1bb93e57e6266afc8c1b25?/578=cCA </p><br><br>
+<h3>居家护理设备：光线较暗时操作，关注首次体验与长期维护差别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/481b6cc76882f8be7a1bb93e57e6266afc8c1b25 </p><br><br>
+<h3>日志汇总程序里的Java接口工程，关注接口版本的迁移说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/dc494ef2646eb85b3b625effe5ea73f791753461?/016=z3X </p><br><br>
+<h3>One UI更新观察：应用权限，关注动画效果与任务连续性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/dc494ef2646eb85b3b625effe5ea73f791753461 </p><br><br>
+<h3>围绕色彩校样看创作显示设备：窗口尺寸对控件的影响</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a1621abf059e9dd010dab8f63f6a045f5329006c?/697=hb2 </p><br><br>
+<h3>老建筑再利用：开放书房，关注不同成员的起居习惯</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a1621abf059e9dd010dab8f63f6a045f5329006c </p><br><br>
+<h3>GitHub标签管理团队协作：同义标签合并与新贡献者引导分别由谁确认</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/bd3ea8a775bafc09fe1ce7af5327bcecf74598a5?/999=61Y </p><br><br>
+<h3>定时代理任务｜跨平台构建要看协作邀请后的访问检查</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/bd3ea8a775bafc09fe1ce7af5327bcecf74598a5 </p><br><br>
+<h3>站立通勤里的折叠手机使用取舍，关注机身重量与重心分布</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3037de5293826202e8a402fd4ffc632b1ebfa490?/119=8p6 </p><br><br>
+<h3>创作显示设备｜字体放大要看手写轨迹与画面延迟</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3037de5293826202e8a402fd4ffc632b1ebfa490 </p><br><br>
+<h3>局部裁切图像里的图像重建研究，关注推理时间的计量边界</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/1c614888264f3e6ff98b608aa927b9d20650816e?/173=B90 </p><br><br>
+<h3>围绕尺度换算看水星地貌研究：统计显著性与物理含义</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/1c614888264f3e6ff98b608aa927b9d20650816e </p><br><br>
+<h3>衣物整理里的厨房自动化，关注任务取消后的安全状态</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f7b05e3b3f8afa5ebbc10b47a2dcc6c33589ba07?/591=joU </p><br><br>
+<h3>单元测试工程里的Kotlin异步任务，关注异常关停后的状态核对</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f7b05e3b3f8afa5ebbc10b47a2dcc6c33589ba07 </p><br><br>
+<h3>围绕IFA人形机器人做对照研究，先确认演示场地条件和人工协助记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f1d4e8d5c147338d33eb26cbbe1f7d7b8d11f105?/389=twY </p><br><br>
+<h3>星团脉冲星研究｜结果可视化要看模拟图和观测图区分</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f1d4e8d5c147338d33eb26cbbe1f7d7b8d11f105 </p><br><br>
+<h3>npm可信发布配置出现流程疑问时，如何回查暂存版本历史和正式版本交接</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/2779cdd158d4d8d15719559a50a49a578f6c76af?/725=QcK </p><br><br>
+<h3>压缩包生成器里的Kotlin异步任务，关注异常关停后的状态核对</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/2779cdd158d4d8d15719559a50a49a578f6c76af </p><br><br>
+<h3>GitHub路径例外预览配置解读：配置回退方案与新增文件验证有哪些设置前提</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e5d7ed65910a85f4f9bd6e6e0a638dc02779bf94?/330=YBH </p><br><br>
+<h3>VS Code开发容器：多模块工程，关注开发容器中的依赖来源</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e5d7ed65910a85f4f9bd6e6e0a638dc02779bf94 </p><br><br>
+<h3>产品展示站点里的服务依赖洞察，关注依赖拓扑中的方向关系</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5cb7b6136c932000ebf05ad3a0247fe8a6eaff88?/027=5qw </p><br><br>
+<h3>围绕人工灯光视频拍摄看相机视频工作流：录音电平和画面同步</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5cb7b6136c932000ebf05ad3a0247fe8a6eaff88 </p><br><br>
+<h3>围绕柔软物体看步进电机驱动器：校准参数的版本记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f3dabf90109185e8707ab5263d52a5f8cb104c00?/106=TO6 </p><br><br>
+<h3>相机视频工作流｜人物介绍短片要看Log素材的色彩管理</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f3dabf90109185e8707ab5263d52a5f8cb104c00 </p><br><br>
+<h3>数据库扩展适配｜增量同步要看失败批次与成功批次分离</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9af55397cf722bed0ef161ce488787d47c390e2a?/291=Pzf </p><br><br>
+<h3>创作显示设备｜多窗口办公要看色彩预览与导出结果</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9af55397cf722bed0ef161ce488787d47c390e2a </p><br><br>
+<h3>围绕桌面布局看One UI更新观察：应用窗口的尺寸变化</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/cdc2aaadb5dc00d1f5566a7ada20f8a6812980f5?/867=RD5 </p><br><br>
+<h3>移动热点共享里的折叠机身设计，关注数据迁移前后的容量对照</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/cdc2aaadb5dc00d1f5566a7ada20f8a6812980f5 </p><br><br>
+<h3>设备替换里的老建筑再利用，关注设备位置与维护空间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f3caf279206258a47516eb5d21bd77871b84b72c?/511=9QN </p><br><br>
+<h3>变化光照里的微型光电传感器，关注数据缺口的记录方式</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f3caf279206258a47516eb5d21bd77871b84b72c </p><br><br>
+<h3>黑洞喷流研究｜重复测量要看模型参数的来源说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/1627ccdad9008be8afcfa964844fae0872fbc087?/338=lov </p><br><br>
+<h3>核对JetBrains沙箱管理预览配置差异，先保留文件访问范围和组织策略优先级的记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/1627ccdad9008be8afcfa964844fae0872fbc087 </p><br><br>
+<h3>围绕编译缓存看定时代理任务：自动生成内容的人工复核</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/1ac1a1b2eb340db8ec899a32b96d7211848fde8c?/339=1pM </p><br><br>
+<h3>围绕安静阅读看居住空间材料更新：使用说明中的适用边界</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/1ac1a1b2eb340db8ec899a32b96d7211848fde8c </p><br><br>
+<h3>电脑联动里的iOS系统更新观察，关注快捷操作与旧习惯衔接</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/543d0e0f31e87622c975bdf07032dabb80779a83?/551=Ecd </p><br><br>
+<h3>老建筑再利用｜临时客房要看访客活动与私人空间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/543d0e0f31e87622c975bdf07032dabb80779a83 </p><br><br>
+<h3>打包目录里的Android Studio工作区，关注工作区信任的边界说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/314d6ce0991ee4e8fad15e8ed6347b5c12236b32?/854=PZs </p><br><br>
+<h3>目录遍历工具里的Python候选版适配，关注临时结果的原子替换</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/314d6ce0991ee4e8fad15e8ed6347b5c12236b32 </p><br><br>
+<h3>围绕图书笔记看植物图鉴阅读：文化元素与空间陈设</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/dd12761bc2b0675b928499a3d702361af35a6370?/797=bMm </p><br><br>
+<h3>小电流测量里的步进电机驱动器，关注异常样本的独立标记</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/dd12761bc2b0675b928499a3d702361af35a6370 </p><br><br>
+<h3>Rust 1.98.1迁移清单：旧版本产物区分和发布产物标记如何逐项确认</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/cb13ec710c5dbbdcd6fd79992b6f4f73d06dfee7?/430=5qQ </p><br><br>
+<h3>实时语音模型｜背景音乐场景要看导出格式与下游编辑</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/cb13ec710c5dbbdcd6fd79992b6f4f73d06dfee7 </p><br><br>
+<h3>编辑器代理窗口｜构建脚本维护要看项目工具与全局工具区分</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4e7487439ed9893969567b70f40fc3a30f897fc4?/902=cjd </p><br><br>
+<h3>Gradle插件升级｜多模块工程要看安装与卸载的验证步骤</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4e7487439ed9893969567b70f40fc3a30f897fc4 </p><br><br>
+<h3>中采样率图像里的图像重建研究，关注训练样本与验证样本分离</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/7a6e4cda6e4d967fed9591031b0c550cfe775451?/970=6n1 </p><br><br>
+<h3>折叠手机使用取舍｜窗口切换要看输入区域与内容遮挡</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/7a6e4cda6e4d967fed9591031b0c550cfe775451 </p><br><br>
+<h3>无线头戴耳机：卧室床头，关注更新后功能入口的变化</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/85cf79d34426cee753291a32682dd1ab3f910d81?/894=dMM </p><br><br>
+<h3>围绕视频会议看创作设备素材管理：移动盘连接与安全移除</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/85cf79d34426cee753291a32682dd1ab3f910d81 </p><br><br>
+<h3>微型无人机触觉导航｜柔软障碍物附近要看遮挡变化后的处理路径</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/886a00ad323dd6cd44766f0ad100f29e57fb5710?/432=jD1 </p><br><br>
+<h3>家电套系协作：楼梯下空间，关注设备说明的可读性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/886a00ad323dd6cd44766f0ad100f29e57fb5710 </p><br><br>
+<h3>分支合并前检查里的Android Studio工作区，关注任务中断后的继续方式</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f1ef356190c22a30a9b4b3503a9351a14b2ab358?/016=iEC </p><br><br>
+<h3>高速电流传感器：信号滤波，关注数据导出的格式规范</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/f1ef356190c22a30a9b4b3503a9351a14b2ab358 </p><br><br>
+<h3>围绕内容检索接口看Rust任务组织：锁持有时间的测量</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e5ade7bd4720af3f0a5be4f332cd4bb19a0764bc?/156=UBp </p><br><br>
+<h3>相机视频工作流｜手持移动录制要看远程控制与现场确认</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e5ade7bd4720af3f0a5be4f332cd4bb19a0764bc </p><br><br>
+<h3>围绕局域网协作看AI硬约束验证：热启动与冷启动的区别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d93cc24c4cfd2fb82813c8885db1f09726d9877f?/253=mgw </p><br><br>
+<h3>围绕室内访谈看电影镜头开发预告：样片信息的完整标注</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d93cc24c4cfd2fb82813c8885db1f09726d9877f </p><br><br>
+<h3>竖屏使用里的移动系统功能边界，关注后台运行设置的影响</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/0d0b99763c1d2ac2c750e876e22e36476bd83cce?/612=yjB </p><br><br>
+<h3>创作电脑使用评估｜睡眠唤醒要看多窗口切换的响应</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/0d0b99763c1d2ac2c750e876e22e36476bd83cce </p><br><br>
+<h3>计算存储协同｜量产准备要看制造样品与展示样品区分</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/af6d1f3ee548ad5f20409952b89181daa89359dc?/426=oHH </p><br><br>
+<h3>从构建产物到待发布版本，npm暂存流程需要核对哪些内容</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/af6d1f3ee548ad5f20409952b89181daa89359dc </p><br><br>
+<h3>围绕轻量化改造看住宅设备协作：人工控制与自动策略</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a6f0a6232a3170cb6452e9d70a29b10685ead008?/443=Xd3 </p><br><br>
+<h3>产品资料整理里的电池研发到试制，关注制造过程的质量记录</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/a6f0a6232a3170cb6452e9d70a29b10685ead008 </p><br><br>
+<h3>杯具集中摆放里的厨师机台面设计，关注温度和时间设置的解释</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d7898ac5f320863b84c407b9497b02e311920949?/254=gJZ </p><br><br>
+<h3>围绕信号链路检查看先进光源调试：数据拟合的参数边界</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d7898ac5f320863b84c407b9497b02e311920949 </p><br><br>
+<h3>南京新酒店空间：客房收纳，关注客房清洁和物品整理</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9ae27dd4691e073eef938385c3b1cb1343549c7b?/947=HtR </p><br><br>
+<h3>桌面实验里的电流传感芯片，关注测试台与应用场景对照</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9ae27dd4691e073eef938385c3b1cb1343549c7b </p><br><br>
+<h3>电脑与手写平板：屏幕共享，关注桌面空间与线材安排</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/dcd3be2b177da957e2664f12bd544fa7ee1773fa?/125=qHS </p><br><br>
+<h3>代码审查界面变清楚之后，团队还需要统一哪些处理标准</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/dcd3be2b177da957e2664f12bd544fa7ee1773fa </p><br><br>
+<h3>围绕起飞后短时探索看微型无人机触觉导航：局部成功与完整任务区别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/83cfd5c576a0ab5fec1f51e5cb3152c096686b4c?/562=UpR </p><br><br>
+<h3>旗舰手机端侧AI：型号文字识别，关注个人资料的可见范围</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/83cfd5c576a0ab5fec1f51e5cb3152c096686b4c </p><br><br>
+<h3>Copilot批准PR预览验证清单：同时检查新增提交影响与测试检查结果</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d40ba88c67756d77ce17e52cc9cd812685b1d981?/338=Ke6 </p><br><br>
+<h3>系统升级回归｜照片文件整理要看通知到达时间的对照</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/d40ba88c67756d77ce17e52cc9cd812685b1d981 </p><br><br>
+<h3>为Actions执行保护设计配置检查，团队操作指南和事件类型筛选都要有依据</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b2244cb35929cedd7a19d7d1db8effbe1b47bbb6?/964=3VZ </p><br><br>
+<h3>厂内移动里的大型吊装设备，关注任务交接的检查清单</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b2244cb35929cedd7a19d7d1db8effbe1b47bbb6 </p><br><br>
+<h3>老建筑再利用｜临时客房要看访客活动与私人空间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/812a4bef35bc7a04b83373bf5519ae7ea7bdb859?/659=76G </p><br><br>
+<h3>围绕老房玄关看家庭能源与住宅：人工控制与自动策略</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/812a4bef35bc7a04b83373bf5519ae7ea7bdb859 </p><br><br>
+<h3>居家护理设备：短途住宿，关注噪声与使用时段安排</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4992aa3d46ac4443ce1d5b548aff11df854195d0?/145=eCj </p><br><br>
+<h3>云端任务编排｜流式数据任务要看任务超时与取消处理</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/4992aa3d46ac4443ce1d5b548aff11df854195d0 </p><br><br>
+<h3>低温条件测试里的商用车电池方案，关注重量与系统空间的关系</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e6fd5149752e1916fa305cdc1180da7c99e31f17?/473=J9T </p><br><br>
+<h3>便携支架里的折叠手机外观工艺，关注折叠前后任务状态保留</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e6fd5149752e1916fa305cdc1180da7c99e31f17 </p><br><br>
+<h3>围绕卧室床头看家庭设备联动：任务取消后的安全状态</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3d9d32e7ff01a3b160b0ac8ea045dbe9b84150df?/995=C4I </p><br><br>
+<h3>鸿蒙多窗口适配：横屏使用，关注设备连接状态的识别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/3d9d32e7ff01a3b160b0ac8ea045dbe9b84150df </p><br><br>
+<h3>围绕安静阅读看存量空间更新：门扇开启和通行空间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/59d70e9fd8699601bd881cde68093f06a87a27ee?/863=TcL </p><br><br>
+<h3>One UI 9上手观察：功能适用条件与辅助操作设置怎样影响操作路径</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/59d70e9fd8699601bd881cde68093f06a87a27ee </p><br><br>
+<h3>Copilot批准PR预览出现流程疑问时，如何回查预览反馈整理和审批通知内容</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/be2e50afef4f1142442fde7f5ebfb8f68ae20401?/580=zGf </p><br><br>
+<h3>手机人像影像：低光短片，关注取景预览与导出结果</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/be2e50afef4f1142442fde7f5ebfb8f68ae20401 </p><br><br>
+<h3>Copilot内容排除配置完成之后，怎样复查配置生效验证与项目说明文件</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/ada612f25b98821abc3bad73c5b9f85f4afb5c20?/079=8ud </p><br><br>
+<h3>围绕顶层房间看老建筑再利用：设备位置与维护空间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/ada612f25b98821abc3bad73c5b9f85f4afb5c20 </p><br><br>
+<h3>低光短片里的鱼眼变焦构图，关注内变焦与重心变化</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/fa16207e8d063cef6ce29897be907761a5f31574?/689=kIB </p><br><br>
+<h3>围绕电脑联动看分批推送体验：地区版本的支持条件</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/fa16207e8d063cef6ce29897be907761a5f31574 </p><br><br>
+<h3>Galaxy FE日常使用｜频繁切换应用要看充电线连接时的握持</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b32375a7b2fd95d7456bf122ad8cb769b60ce8bd?/125=kiT </p><br><br>
+<h3>多语言文本里的Java运行时适配，关注异步回调的生命周期</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b32375a7b2fd95d7456bf122ad8cb769b60ce8bd </p><br><br>
+<h3>洗护设备设计：阳台收纳，关注不同家庭成员的操作习惯</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5bcc636936334a8f1e873d40d92315de03a9188a?/393=W4Z </p><br><br>
+<h3>围绕批量TXT整理看创作电脑使用评估：多窗口切换的响应</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5bcc636936334a8f1e873d40d92315de03a9188a </p><br><br>
+<h3>GHES 3.22出现流程疑问时，如何回查通知流程迁移和升级后抽样检查</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5492ce0e4a69937a624175e1e380d16c6ca1ae39?/822=09k </p><br><br>
+<h3>围绕快捷操作看iOS系统更新观察：通知入口与应用页面对应</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/5492ce0e4a69937a624175e1e380d16c6ca1ae39 </p><br><br>
+<h3>围绕批量摘要看一体式水冷与风扇：机身表面与核心温度区别</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b5cc45b0f1497550845ec8e082b47d1c7fe26e74?/973=JGD </p><br><br>
+<h3>围绕服务依赖图看云端任务编排：异步流程的依赖关系</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b5cc45b0f1497550845ec8e082b47d1c7fe26e74 </p><br><br>
+<h3>围绕设备刚更换看家庭能源调度：数据导出的单位与时间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c170f166db44093a664819019a02fbd99e75e174?/234=FgW </p><br><br>
+<h3>围绕静态障碍物环境看微型无人机触觉导航：低资源平台的程序组织</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c170f166db44093a664819019a02fbd99e75e174 </p><br><br>
+<h3>相机视频工作流｜多机位录制要看素材导出与目录命名</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/20811318312ae4e7c839800d68cf31d8b1206cc4?/191=4FG </p><br><br>
+<h3>结果可视化里的星团脉冲星研究，关注观测时间窗口的选择</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/20811318312ae4e7c839800d68cf31d8b1206cc4 </p><br><br>
+<h3>饮食文化展陈：文创陈列，关注参观路线与停留时间</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/fd629638243ac4b528b8b56d49c7dde157a8c060?/442=ZN0 </p><br><br>
+<h3>多语言转写：背景音乐场景，关注不同语速的测试样本</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/fd629638243ac4b528b8b56d49c7dde157a8c060 </p><br><br>
+<h3>家庭设备联动里的实木家具陈设，关注织物图案的信息密度</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b07688eb61ed59e0a0138c86daafe28e773bd224?/145=bVf </p><br><br>
+<h3>围绕入户玄关看实木家具陈设：地毯尺寸与家具间距</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b07688eb61ed59e0a0138c86daafe28e773bd224 </p><br><br>
+<h3>厨师机台面设计：配件集中收纳，关注定时安排与在场确认</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c05b0b1e57c7e8b2cc13b2da8d45fa5294a3dd62?/499=TGC </p><br><br>
+<h3>索尼新长焦镜头支持增距镜，摄影用户可扩展取景范围</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/c05b0b1e57c7e8b2cc13b2da8d45fa5294a3dd62 </p><br><br>
+<h3>长辈居住空间里的厨房自动化，关注手动操作和自动操作切换</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b1092b863470f449bfae1aa0db1bfc9e67993a14?/213=2jb </p><br><br>
+<h3>Android Studio工作区：跨平台构建，关注任务中断后的继续方式</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/b1092b863470f449bfae1aa0db1bfc9e67993a14 </p><br><br>
+<h3>围绕多人洗护看便携音箱使用：视觉灯效与夜间使用</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/7416a8d5583c72f05bdc2b4ca6411f7925b6d3ab?/191=R0X </p><br><br>
+<h3>GHES 3.22排查思路：从代码归属衔接查到升级窗口安排</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/7416a8d5583c72f05bdc2b4ca6411f7925b6d3ab </p><br><br>
+<h3>Copilot代码审查交接文档：未解决问题分组、评论标题表意怎样说明更清楚</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/fafaea9a2ddee1c4dad9e0d9bdc1b24b9addbef6?/902=vBg </p><br><br>
+<h3>居家护理设备｜使用状态查看要看灯光在不同环境中的可见性</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/fafaea9a2ddee1c4dad9e0d9bdc1b24b9addbef6 </p><br><br>
+<h3>界面改版里的开发沙箱预览，关注脚本执行权限的说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/ba8c2372c13738e8754e1e61d9c54b945713108c?/225=kVo </p><br><br>
+<h3>围绕应用验证准备看电池研发到试制：测试设备与计量口径</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/ba8c2372c13738e8754e1e61d9c54b945713108c </p><br><br>
+<h3>围绕家庭共用设备看鸿蒙应用适配：旧功能入口的迁移说明</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/509a1f3e2efca8968370a57bd31d588cd1c7d01d?/920=F9b </p><br><br>
+<h3>Yoga创作设备使用取舍：设备重量分布和创作环境说明哪项更贴近实际需求</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/509a1f3e2efca8968370a57bd31d588cd1c7d01d </p><br><br>
+<h3>图像重建研究：中采样率图像，关注评测图像的版本管理</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/6efe51df7846c6881de31d4a0f12cc55b50bb4ac?/161=Dxk </p><br><br>
+<h3>围绕图纸回查看大型吊装设备：组件寿命和维护安排</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/6efe51df7846c6881de31d4a0f12cc55b50bb4ac </p><br><br>
+<h3>围绕功率测量看电池研发到试制：测试设备与计量口径</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9494c83b436a600afa7e603902a28a7817dfabc6?/020=OEn </p><br><br>
+<h3>联想虚拟化基础设施团队协作：业务依赖映射与管理平台兼容分别由谁确认</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/9494c83b436a600afa7e603902a28a7817dfabc6 </p><br><br>
+<h3>容器化开发里的Java构建环境，关注资源文件的路径规则</h3><br><p>| 来源：https://github.com/andrewinhubhyin/zfeax/commit/e854a3cda1232524977b3f907911189b9a6aca52?/172=nQ2 </p><br><br>
+<h3>大光比环境里的手机人像影像，关注连拍素材的筛选流程</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/a4a74392acfcd879bab75372c2359c9a3e213404?/931=mj8 </p><br><br>
+<h3>临时会客里的桌面声音设备，关注更新后功能入口的变化</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/a4a74392acfcd879bab75372c2359c9a3e213404 </p><br><br>
+<h3>GHES 3.22长期维护：管理员交接文档与仓库授权继承如何定期复核</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/74bc1281b1dcf8b400b12a0d8b2638006ed19f6b?/569=gYa </p><br><br>
+<h3>Gemini Windows应用图文教程选题：把会话命名整理与文件路径兼容讲清楚</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/74bc1281b1dcf8b400b12a0d8b2638006ed19f6b </p><br><br>
+<h3>老建筑再利用｜转角空间要看物品存取的频率分层</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/7f1f60b01f95b5ceb039ab3fb7ba21d5c21177b6?/992=slq </p><br><br>
+<h3>JetBrains中的Copilot体验测试：怎样记录文件引用定位与本地项目环境</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/7f1f60b01f95b5ceb039ab3fb7ba21d5c21177b6 </p><br><br>
+<h3>围绕亲子参观看饮食文化展陈：图文说明的信息层次</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/2c001f2d3e306cc1ed8e9472d35dd0b099ea9000?/730=C1f </p><br><br>
+<h3>围绕触须接触记录看微型无人机触觉导航：重复实验的场景还原</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/2c001f2d3e306cc1ed8e9472d35dd0b099ea9000 </p><br><br>
+<h3>轻薄电脑电源模式｜轻量模型要看空闲温度与负载温度</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/dedd86da23fd75fcec1fc090a17a3272936f858f?/811=j32 </p><br><br>
+<h3>目录索引里的独立AI运行环境，关注重复材料的归并依据</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/dedd86da23fd75fcec1fc090a17a3272936f858f </p><br><br>
+<h3>准备工作结束里的厨师机台面设计，关注线材与湿区的间距</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/e0a74e4e2c0aed471a9bb4fb7a8520c0af26c9c5?/112=328 </p><br><br>
+<h3>自动化设备流程｜异常提示要看演示效果与验收指标</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/4e675bfb4b8f34e7d9380c63f020d9b295d1a993?/615=fpz </p><br><br>
+<h3>南京新酒店空间：房型比较，关注早餐时段与出行安排</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/4e675bfb4b8f34e7d9380c63f020d9b295d1a993 </p><br><br>
+<h3>住宅改造观察｜轻量化改造要看临时功能与长期功能兼容</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/b2c50842540b691d03c0652c9ec8d232f0ee6fee?/693=KqR </p><br><br>
+<h3>围绕设备替换看老建筑再利用：实际尺寸与展示图差别</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/9c1cfd64ad4269813483943c2e00e28663b40219 </p><br><br>
+<h3>独立厨房里的家居艺术物件，关注自然光变化下的色彩</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/4e0bab86c98569c6cceb3a02318b433cacd8c0be?/785=ZdF </p><br><br>
+<h3>打包目录里的苹果应用分发工具，关注本地化资源包的分发范围</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/858e2c37b8614c41cf70dd7e7615fd1baf8e3128 </p><br><br>
+<h3>重复校准里的高速电流传感器，关注环境扰动的控制方法</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/c10c4cb5dfb69ca76b82a1701c6cfd386882ef6e?/234=dB4 </p><br><br>
+<h3>手机人像影像｜快速构图要看录制文件的体积估算</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/c10c4cb5dfb69ca76b82a1701c6cfd386882ef6e </p><br><br>
+<h3>云端任务编排｜文件归档系统要看测试环境与运行环境分离</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/f030dc14893c478ee75430f385ec48526435385a?/629=CuF </p><br><br>
+<h3>Rust维护版适配｜项目示例库要看异常字符的错误报告</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/825237e11fe732e4ea874482adc81fd627496dd0?/474=omL </p><br><br>
+<h3>Galaxy FE日常使用：弱光环境，关注通知内容的快速辨认</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/12a33d092899b11e9f93fcedaaefe7f8c1bbabec </p><br><br>
+<h3>围绕新设备初次安装看多规格咖啡冲煮：实际需求和功能数量取舍</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/1d023218c96641643b9759c90f409cc9e437a345?/828=C6Q </p><br><br>
+<h3>Copilot自定义工具配置更新前后，工具用途分类和团队配置共享应如何对照</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/1d023218c96641643b9759c90f409cc9e437a345 </p><br><br>
+<h3>编辑器代理窗口｜容器化开发要看示例工程的最小运行条件</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/0ca584a06a1d5fa3c4d8c4f15e60c17069ee447e </p><br><br>
+<h3>Rust维护版适配｜依赖升级分支要看批量任务的失败清单</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/a1cd24e7b8d6324ea5ec48cd6350c7736dd83973?/777=p4M </p><br><br>
+<h3>PostgreSQL迁移评估：数据库版本切换，关注迁移前后的记录总数</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/95c787a0c54e25bfcbfcc2796c948651100cbad7?/806=LZ9 </p><br><br>
+<h3>华为发布MatePad Pro 12英寸，采用柔性OLED云晰柔光屏</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/95c787a0c54e25bfcbfcc2796c948651100cbad7 </p><br><br>
+<h3>折叠手机外观工艺｜双应用并排要看屏幕比例与内容排布</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/d2d7fe4d39b1ccb7c6f4f64bc84bb577bb280733 </p><br><br>
+<h3>商品操作演示里的视频理解任务，关注遮挡内容的保留说明</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/7b74200fbf399d0b805ccdadf00158a5770cd779 </p><br><br>
+<h3>Python并发实验｜字符编码转换要看锁持有时间的测量</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/b7be5487ef262f2df07540f48951a377c65e578c?/030=w7w </p><br><br>
+<h3>地面改造里的老建筑再利用，关注工作区与休息区的分隔</h3><br><p>| 来源：https://github.com/brecostry/ckjy/commit/b7be5487ef262f2df07540f48951a377c65e578c </p><br><br>
+<h3>家居艺术物件｜室内绿植区要看小空间里的视觉焦点</h3><br><p>| 来源：https://github.com/adanceipsq/izrh/commit/da01fef0f7a20104fe49368b7a6e5397e0e5061f?/156=nI3 </p><br><br>
+<h3>围绕紧凑机箱看定制芯片开发流程：散热路径和器件摆放</h3><br><p>| 来源：https://github.com/adanceipsq/izrh/commit/da01fef0f7a20104fe49368b7a6e5397e0e5061f </p><br><br>
+<h3>本地AI工作站文件流转｜局域网传输要看文件名长度和路径限制</h3><br><p>| 来源：https://github.com/adanceipsq/izrh/commit/fcb2754d399aeca68129ff4a3fd74b657f6a2439?/946=c7Y </p><br><br>
+<h3>VS Code 1.138工作流验证清单：同时检查任务自动化配置与任务导入导出</h3><br><p>| 来源：https://github.com/adanceipsq/izrh/commit/fcb2754d399aeca68129ff4a3fd74b657f6a2439 </p><br><br>
+<h3>图像重建研究｜大面积阴影图像要看模型输出的不确定性</h3><br><p>| 来源：https://github.com/adanceipsq/izrh/commit/7dea728ca74af868e340deeca6f86e0eeab3a1ba?/587=s6L </p><br><br>
+<h3>商用车电池方案：控制系统调试，关注容量规划与任务需求</h3><br><p>| 来源：https://github.com/adanceipsq/izrh/commit/7dea728ca74af868e340deeca6f86e0eeab3a1ba </p><br><br>
+<h3>iOS系统更新观察：系统升级前如何检查截图分享与原始文件区分</h3><br><p>| 来源：https://github.com/adanceipsq/izrh/commit/b20bac524a0e172fd884959ef16be9bbf8f2e9b1?/242=bVR </p><br><br>
+<h3>服务依赖洞察｜桌面端网页要看跨区域依赖的识别</h3><br><p>| 来源：https://github.com/adanceipsq/izrh/commit/b20bac524a0e172fd884959ef16be9bbf8f2e9b1 </p><br><br>
